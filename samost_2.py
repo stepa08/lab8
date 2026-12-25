@@ -12,4 +12,3 @@ def power(num, exp):
 
     return num * power(num, exp - 1)
 
-print(power(6, 6))

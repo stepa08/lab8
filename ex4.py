@@ -38,7 +38,4 @@ def binary_search(arr, target, low=0, high=None):
         return binary_search(arr, target, low, mid - 1)
 
 
-print(sum_recursion(12345))
-print(reverse_string("Python"))
-print(palindrom("racecar"))
-print(binary_search([1, 2, 3, 4, 5], 3))       
+ 
